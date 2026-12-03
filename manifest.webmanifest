@@ -1,0 +1,17 @@
+{
+  "name": "Beef Cuts Master 3D",
+  "short_name": "Beef Cuts 3D",
+  "description": "กายวิภาคและชิ้นส่วนเนื้อวัว 3D พร้อมคู่มือ Wagyu",
+  "lang": "th",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b0d11",
+  "theme_color": "#0b0d11",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
